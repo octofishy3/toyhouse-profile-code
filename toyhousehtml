@@ -1,0 +1,58 @@
+<div style="background:#60b99a url(http://www.atomicaffliction.com/images/templates/6b.gif) repeat top;padding:100px 0;font:11px Trebuchet MS,sans-serif;line-height:15px;text-align:justify;">
+  <div style="width:589px;margin:0 auto;">
+
+    <!-- NAV -->
+    <div style="width:589px;height:59px;background:url(http://cbimg6.com/layouts/09/11/35974ab.png) no-repeat top center;">
+      <table width="589" cellspacing="0" cellpadding="0"  style="collapse;">
+        <tr>
+          <td width="90" align="center">
+            <a href="#" style="display:block;padding-top:25px;font-size:10px;font-weight:bold;color:#fff;text-decoration:none;text-transform:lowercase;">profile
+            <img src="https://tinyurl.com/3pt4h5va" style="max-width:200px;">
+            </a></td>
+            
+          <td width="90" align="center"><a href="#" style="display:block;padding-top:25px;font-size:10px;font-weight:bold;color:#fff;text-decoration:none;text-transform:lowercase;">link 1
+          <img src="https://tinyurl.com/mry65e2b" style="max-width:200px;">
+          </a></td>
+          
+          <td width="90" align="center"><a href="#" style="display:block;padding-top:25px;font-size:10px;font-weight:bold;color:#fff;text-decoration:none;text-transform:lowercase;">link 2
+          <img src="https://tinyurl.com/4y7svhvj" style="max-width:200px;">
+          </a></td>
+          
+          <td width="90" align="center"><a href="#" style="display:block;padding-top:25px;font-size:10px;font-weight:bold;color:#fff;text-decoration:none;text-transform:lowercase;">link 3
+          <img src="https://tinyurl.com/5cm5dywk" style="max-width:200px;">
+          </a></td>
+          
+          <td width="90" align="center"><a href="#" style="display:block;padding-top:25px;font-size:10px;font-weight:bold;color:#fff;text-decoration:none;text-transform:lowercase;">link 4
+          <img src="https://tinyurl.com/4wu7b35x" style="max-width:200px;">
+          </a></td>
+          
+          <td width="90" align="center"><a href="#" style="display:block;padding-top:25px;font-size:10px;font-weight:bold;color:#fff;text-decoration:none;text-transform:lowercase;">link 5
+          <img src="https://tinyurl.com/bjudxzh3" style="max-width:200px;">
+          </a></td>
+          
+        </tr>
+      </table>
+    </div>
+
+    <!-- MAIN -->
+    <div style="width:589px;background:#fff;padding:15px;border-top:8px solid #d3ce3d;border-bottom:8px solid #d3ce3d;">
+      <div style="font-size:20px;font-weight:bold;letter-spacing:-1px;color:#f77825;text-align:center;text-transform:lowercase;margin-bottom:10px;">
+        maravessa
+      </div>
+
+      This is my first time using toyhouse, im exited to share my charactars and art!!<br><br>
+
+      <span style="color:#d3ce3d;text-transform:uppercase;">bold.</span>
+      <span style="color:#60b99a;font-style:italic;"> italic.</span>
+      <span style="border-bottom:1px dotted #f77825;"> underlined.</span>
+      <a href="http://www.atomicaffliction.com" target="_blank" style="color:#f77825;text-decoration:none;"> link.</a>
+    </div>
+
+    <!-- FOOTER -->
+    <div style="width:589px;background:#554236;color:#fff;text-align:center;padding:10px;">
+      maravessa 2026  –
+      <a href="http://www.atomicaffliction.com" target="_blank" style="color:#f77825;text-decoration:none;">stylesheet credit</a>
+    </div>
+
+  </div>
+</div>
